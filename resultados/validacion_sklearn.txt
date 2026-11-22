@@ -1,0 +1,10 @@
+﻿k=6:
+libros: 6 | vocabulario sklearn: 10550 | vocabulario CSV: 10550
+mismo vocabulario y orden: True
+mismos renglones: True
+matriz identica a sklearn: True
+k=18:
+libros: 18 | vocabulario sklearn: 17823 | vocabulario CSV: 17823
+mismo vocabulario y orden: True
+mismos renglones: True
+matriz identica a sklearn: True

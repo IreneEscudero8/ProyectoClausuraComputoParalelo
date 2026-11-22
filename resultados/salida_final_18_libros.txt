@@ -1,0 +1,31 @@
+﻿Procesos: 4 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: matriz_bolsa_18_libros.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 7 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.055737 s   (mejor: 0.050830 s)
+Tiempo paralelo (mediana): 0.026825 s   (mejor: 0.023516 s)
+Speed-up   = 2.078   (mediana serial / mediana paralelo)
+Speed-up   = 2.161   (mejores tiempos)
+Eficiencia = 0.519   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 35.34 | une 13.18
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 13.18 | histograma 1.26 | empaca 0.75 | alltoall 0.34 | une(local) 3.08 | junta(rank0) 3.49
+RESULTADO,18,4,2430887,17823,0.055737,0.026825,2.0778,1

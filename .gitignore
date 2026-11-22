@@ -1,0 +1,12 @@
+# programas compilados
+*.exe
+*.o
+# libros descargados (se vuelven a bajar con el programa)
+libros/
+# salidas de prueba
+salida_p*.csv
+salida_tmp.csv
+bolsa_nuevo_prueba.cpp
+log_paso1.txt
+resultados/corridas_paso1.txt
+__pycache__/

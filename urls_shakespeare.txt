@@ -1,0 +1,9 @@
+# Libros de Project Gutenberg (obras de Shakespeare), k=6
+# formato:  <url> [nombre]
+# (espejo gutenberg.pglaf.org: www.gutenberg.org bloquea descargas automaticas)
+https://gutenberg.pglaf.org/1/5/1/1515/1515-0.txt shakespeare_the_merchant_of_venice
+https://gutenberg.pglaf.org/1/5/1/1513/1513-0.txt shakespeare_romeo_juliet
+https://gutenberg.pglaf.org/1/5/2/1524/1524-0.txt shakespeare_hamlet
+https://gutenberg.pglaf.org/1/5/3/1533/1533-0.txt shakespeare_macbeth
+https://gutenberg.pglaf.org/1/5/3/1532/1532-0.txt shakespeare_king_lear
+https://gutenberg.pglaf.org/1/5/3/1531/1531-0.txt shakespeare_othello

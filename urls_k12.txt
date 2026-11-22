@@ -1,0 +1,15 @@
+# Libros de Project Gutenberg (obras de Shakespeare), k=12
+# formato:  <url> [nombre]
+# (espejo gutenberg.pglaf.org: www.gutenberg.org bloquea descargas automaticas)
+https://gutenberg.pglaf.org/1/5/1/1515/1515-0.txt shakespeare_the_merchant_of_venice
+https://gutenberg.pglaf.org/1/5/1/1513/1513-0.txt shakespeare_romeo_juliet
+https://gutenberg.pglaf.org/1/5/2/1524/1524-0.txt shakespeare_hamlet
+https://gutenberg.pglaf.org/1/5/3/1533/1533-0.txt shakespeare_macbeth
+https://gutenberg.pglaf.org/1/5/3/1532/1532-0.txt shakespeare_king_lear
+https://gutenberg.pglaf.org/1/5/3/1531/1531-0.txt shakespeare_othello
+https://gutenberg.pglaf.org/1/5/2/1522/1522-0.txt shakespeare_julius_caesar
+https://gutenberg.pglaf.org/1/5/1/1514/1514-0.txt shakespeare_midsummer_nights_dream
+https://gutenberg.pglaf.org/1/5/1/1519/1519-0.txt shakespeare_much_ado_about_nothing
+https://gutenberg.pglaf.org/1/5/2/1523/1523-0.txt shakespeare_as_you_like_it
+https://gutenberg.pglaf.org/1/5/2/1526/1526-0.txt shakespeare_twelfth_night
+https://gutenberg.pglaf.org/1/5/4/1540/1540-0.txt shakespeare_the_tempest

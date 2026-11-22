@@ -1,0 +1,12 @@
+﻿CPU: Intel(R) Core(TM) i7-10610U CPU @ 1.80GHz
+Nucleos fisicos: 4
+Procesadores logicos: 8
+Frecuencia base (MHz): 2304
+Cache L2 (KB): 1024  Cache L3 (KB): 8192
+RAM (GB): 31.8
+Sistema operativo: Microsoft Windows 11 Pro 10.0.26200
+g++: g++.exe (Rev3, Built by MSYS2 project) 16.2.0
+MPI: Microsoft MPI Startup Program [Version 10.1.12498.52]
+curl: curl 8.22.0 (Windows) libcurl/8.22.0 Schannel zlib/1.3.2 WinIDN WinLDAP
+Python (py): Python 3.11.9
+msmpi.dll en System32: True

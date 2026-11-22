@@ -1,0 +1,19 @@
+﻿Procesos: 4 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: matriz_bolsa_6_libros.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 7 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.023448 s   (mejor: 0.020328 s)
+Tiempo paralelo (mediana): 0.011639 s   (mejor: 0.008507 s)
+Speed-up   = 2.015   (mediana serial / mediana paralelo)
+Speed-up   = 2.390   (mejores tiempos)
+Eficiencia = 0.504   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 12.92 | une 6.51
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 4.38 | histograma 0.63 | empaca 0.25 | alltoall 0.30 | une(local) 1.56 | junta(rank0) 1.03
+RESULTADO,6,4,868240,10550,0.023448,0.011639,2.0146,1

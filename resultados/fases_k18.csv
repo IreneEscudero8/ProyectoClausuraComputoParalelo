@@ -1,0 +1,5 @@
+,Contar palabras,Unir y ordenar,Repartir palabras (MPI),Juntar en el proceso 0
+Serial,38.51,15.48,0.0,0.0
+2 procesos,24.14,7.06,2.73,1.26
+4 procesos,13.02,2.92,5.36,1.52
+8 procesos,9.37,1.89,3.6,1.87

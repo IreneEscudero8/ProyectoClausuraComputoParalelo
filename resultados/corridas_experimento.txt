@@ -1,0 +1,1426 @@
+﻿
+### k=18 q=1 corrida=1
+Procesos: 1 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 36.73 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.140841 s   (mejor: 0.078039 s)
+Tiempo paralelo (mediana): 0.140744 s   (mejor: 0.082531 s)
+Speed-up   = 1.001   (mediana serial / mediana paralelo)
+Speed-up   = 0.946   (mejores tiempos)
+Eficiencia = 1.001   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 94.83 | une 38.02
+PERFIL paralelo[ms]: reparto 0.03 | cuenta 123.14 | histograma 1.91 | empaca 5.01 | alltoall 0.40 | une(local) 31.88 | junta(rank0) 2.42
+RESULTADO,18,1,2430887,17823,0.140841,0.140744,1.0007,1
+### k=18 q=1 corrida=2
+Procesos: 1 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.094899 s   (mejor: 0.074339 s)
+Tiempo paralelo (mediana): 0.093987 s   (mejor: 0.075870 s)
+Speed-up   = 1.010   (mediana serial / mediana paralelo)
+Speed-up   = 0.980   (mejores tiempos)
+Eficiencia = 1.010   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 51.14 | une 31.92
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 84.69 | histograma 1.36 | empaca 3.52 | alltoall 0.49 | une(local) 18.34 | junta(rank0) 1.53
+RESULTADO,18,1,2430887,17823,0.094899,0.093987,1.0097,1
+### k=18 q=1 corrida=3
+Procesos: 1 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.091591 s   (mejor: 0.063681 s)
+Tiempo paralelo (mediana): 0.094291 s   (mejor: 0.070375 s)
+Speed-up   = 0.971   (mediana serial / mediana paralelo)
+Speed-up   = 0.905   (mejores tiempos)
+Eficiencia = 0.971   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 103.66 | une 31.38
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 74.35 | histograma 1.76 | empaca 4.17 | alltoall 0.45 | une(local) 27.90 | junta(rank0) 2.25
+RESULTADO,18,1,2430887,17823,0.091591,0.094291,0.9714,1
+### k=18 q=2 corrida=1
+Procesos: 2 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.063880 s   (mejor: 0.057419 s)
+Tiempo paralelo (mediana): 0.040970 s   (mejor: 0.032903 s)
+Speed-up   = 1.559   (mediana serial / mediana paralelo)
+Speed-up   = 1.745   (mejores tiempos)
+Eficiencia = 0.780   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 69.24 | une 43.43
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 24.08 | histograma 0.71 | empaca 1.87 | alltoall 0.58 | une(local) 8.28 | junta(rank0) 1.33
+RESULTADO,18,2,2430887,17823,0.063880,0.040970,1.5592,1
+### k=18 q=2 corrida=2
+Procesos: 2 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.066063 s   (mejor: 0.056405 s)
+Tiempo paralelo (mediana): 0.054523 s   (mejor: 0.032260 s)
+Speed-up   = 1.212   (mediana serial / mediana paralelo)
+Speed-up   = 1.748   (mejores tiempos)
+Eficiencia = 0.606   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 41.07 | une 16.43
+PERFIL paralelo[ms]: reparto 0.07 | cuenta 20.31 | histograma 1.05 | empaca 1.44 | alltoall 0.20 | une(local) 6.24 | junta(rank0) 1.10
+RESULTADO,18,2,2430887,17823,0.066063,0.054523,1.2117,1
+### k=18 q=2 corrida=3
+Procesos: 2 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.057826 s   (mejor: 0.053450 s)
+Tiempo paralelo (mediana): 0.035353 s   (mejor: 0.031637 s)
+Speed-up   = 1.636   (mediana serial / mediana paralelo)
+Speed-up   = 1.689   (mejores tiempos)
+Eficiencia = 0.818   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 41.70 | une 17.54
+PERFIL paralelo[ms]: reparto 0.06 | cuenta 24.50 | histograma 0.55 | empaca 1.23 | alltoall 0.58 | une(local) 7.06 | junta(rank0) 1.26
+RESULTADO,18,2,2430887,17823,0.057826,0.035353,1.6357,1
+### k=18 q=4 corrida=1
+Procesos: 4 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.064586 s   (mejor: 0.054142 s)
+Tiempo paralelo (mediana): 0.028066 s   (mejor: 0.019782 s)
+Speed-up   = 2.301   (mediana serial / mediana paralelo)
+Speed-up   = 2.737   (mejores tiempos)
+Eficiencia = 0.575   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 38.50 | une 15.48
+PERFIL paralelo[ms]: reparto 0.03 | cuenta 12.84 | histograma 7.12 | empaca 0.89 | alltoall 0.17 | une(local) 3.02 | junta(rank0) 1.61
+RESULTADO,18,4,2430887,17823,0.064586,0.028066,2.3012,1
+### k=18 q=4 corrida=2
+Procesos: 4 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.056913 s   (mejor: 0.051910 s)
+Tiempo paralelo (mediana): 0.023401 s   (mejor: 0.018859 s)
+Speed-up   = 2.432   (mediana serial / mediana paralelo)
+Speed-up   = 2.753   (mejores tiempos)
+Eficiencia = 0.608   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 38.51 | une 17.26
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 13.00 | histograma 4.30 | empaca 0.94 | alltoall 0.12 | une(local) 2.87 | junta(rank0) 1.52
+RESULTADO,18,4,2430887,17823,0.056913,0.023401,2.4321,1
+### k=18 q=4 corrida=3
+Procesos: 4 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.057259 s   (mejor: 0.053944 s)
+Tiempo paralelo (mediana): 0.026963 s   (mejor: 0.023969 s)
+Speed-up   = 2.124   (mediana serial / mediana paralelo)
+Speed-up   = 2.251   (mejores tiempos)
+Eficiencia = 0.531   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 38.15 | une 13.36
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 17.31 | histograma 0.39 | empaca 0.71 | alltoall 0.19 | une(local) 2.92 | junta(rank0) 1.47
+RESULTADO,18,4,2430887,17823,0.057259,0.026963,2.1236,1
+### k=18 q=8 corrida=1
+Procesos: 8 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.053948 s   (mejor: 0.052752 s)
+Tiempo paralelo (mediana): 0.018901 s   (mejor: 0.016086 s)
+Speed-up   = 2.854   (mediana serial / mediana paralelo)
+Speed-up   = 3.279   (mejores tiempos)
+Eficiencia = 0.357   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 35.51 | une 15.41
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 8.69 | histograma 2.66 | empaca 0.47 | alltoall 0.48 | une(local) 1.89 | junta(rank0) 1.87
+RESULTADO,18,8,2430887,17823,0.053948,0.018901,2.8543,1
+### k=18 q=8 corrida=2
+Procesos: 8 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.055068 s   (mejor: 0.051391 s)
+Tiempo paralelo (mediana): 0.019779 s   (mejor: 0.015887 s)
+Speed-up   = 2.784   (mediana serial / mediana paralelo)
+Speed-up   = 3.235   (mejores tiempos)
+Eficiencia = 0.348   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 34.83 | une 14.02
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 9.35 | histograma 2.52 | empaca 0.47 | alltoall 0.43 | une(local) 1.95 | junta(rank0) 2.51
+RESULTADO,18,8,2430887,17823,0.055068,0.019779,2.7842,1
+### k=18 q=8 corrida=3
+Procesos: 8 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.055266 s   (mejor: 0.051595 s)
+Tiempo paralelo (mediana): 0.027962 s   (mejor: 0.016013 s)
+Speed-up   = 1.976   (mediana serial / mediana paralelo)
+Speed-up   = 3.222   (mejores tiempos)
+Eficiencia = 0.247   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 39.51 | une 13.17
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 12.77 | histograma 5.94 | empaca 0.54 | alltoall 0.47 | une(local) 1.88 | junta(rank0) 1.83
+RESULTADO,18,8,2430887,17823,0.055266,0.027962,1.9765,1
+### k=18 q=16 corrida=1
+Procesos: 16 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.075969 s   (mejor: 0.059459 s)
+Tiempo paralelo (mediana): 0.530764 s   (mejor: 0.454902 s)
+Speed-up   = 0.143   (mediana serial / mediana paralelo)
+Speed-up   = 0.131   (mejores tiempos)
+Eficiencia = 0.009   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 54.54 | une 18.26
+PERFIL paralelo[ms]: reparto 0.06 | cuenta 17.70 | histograma 44.46 | empaca 0.59 | alltoall 406.71 | une(local) 1.63 | junta(rank0) 54.11
+RESULTADO,18,16,2430887,17823,0.075969,0.530764,0.1431,1
+### k=18 q=16 corrida=2
+Procesos: 16 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.075834 s   (mejor: 0.066189 s)
+Tiempo paralelo (mediana): 0.496273 s   (mejor: 0.454671 s)
+Speed-up   = 0.153   (mediana serial / mediana paralelo)
+Speed-up   = 0.146   (mejores tiempos)
+Eficiencia = 0.010   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 53.23 | une 18.40
+PERFIL paralelo[ms]: reparto 0.05 | cuenta 6.53 | histograma 61.02 | empaca 0.50 | alltoall 391.83 | une(local) 1.70 | junta(rank0) 43.26
+RESULTADO,18,16,2430887,17823,0.075834,0.496273,0.1528,1
+### k=18 q=16 corrida=3
+Procesos: 16 | Libros (k): 18 | Bytes totales: 2430887 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+  [12] shakespeare_the_winters_tale        146519 bytes  THE WINTERΓÇÖS TALE
+  [13] shakespeare_taming_of_the_shrew     125363 bytes  THE TAMING OF THE SHREW
+  [14] shakespeare_antony_cleopatra        154388 bytes  ANTONY AND CLEOPATRA
+  [15] shakespeare_coriolanus              168487 bytes  THE TRAGEDY OF CORIOLANUS
+  [16] shakespeare_measure_for_measure     127472 bytes  MEASURE FOR MEASURE
+  [17] shakespeare_henry_v                 154949 bytes  THE LIFE OF KING HENRY V
+
+Vocabulario (columnas): 17823 | Matriz: 18 x 17823 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.078166 s   (mejor: 0.070798 s)
+Tiempo paralelo (mediana): 0.492226 s   (mejor: 0.461682 s)
+Speed-up   = 0.159   (mediana serial / mediana paralelo)
+Speed-up   = 0.153   (mejores tiempos)
+Eficiencia = 0.010   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 57.09 | une 18.74
+PERFIL paralelo[ms]: reparto 0.05 | cuenta 21.68 | histograma 10.14 | empaca 0.46 | alltoall 438.29 | une(local) 1.79 | junta(rank0) 58.36
+RESULTADO,18,16,2430887,17823,0.078166,0.492226,0.1588,1
+### k=12 q=1 corrida=1
+Procesos: 1 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.034475 s   (mejor: 0.032776 s)
+Tiempo paralelo (mediana): 0.037369 s   (mejor: 0.036045 s)
+Speed-up   = 0.923   (mediana serial / mediana paralelo)
+Speed-up   = 0.909   (mejores tiempos)
+Eficiencia = 0.923   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 23.63 | une 8.96
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 23.74 | histograma 0.68 | empaca 1.45 | alltoall 0.16 | une(local) 8.34 | junta(rank0) 0.77
+RESULTADO,12,1,1553709,13873,0.034475,0.037369,0.9226,1
+### k=12 q=1 corrida=2
+Procesos: 1 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.035651 s   (mejor: 0.033498 s)
+Tiempo paralelo (mediana): 0.038084 s   (mejor: 0.036721 s)
+Speed-up   = 0.936   (mediana serial / mediana paralelo)
+Speed-up   = 0.912   (mejores tiempos)
+Eficiencia = 0.936   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 23.05 | une 8.91
+PERFIL paralelo[ms]: reparto 0.00 | cuenta 23.37 | histograma 0.70 | empaca 1.48 | alltoall 0.16 | une(local) 8.09 | junta(rank0) 0.75
+RESULTADO,12,1,1553709,13873,0.035651,0.038084,0.9361,1
+### k=12 q=1 corrida=3
+Procesos: 1 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.033728 s   (mejor: 0.032277 s)
+Tiempo paralelo (mediana): 0.037107 s   (mejor: 0.036033 s)
+Speed-up   = 0.909   (mediana serial / mediana paralelo)
+Speed-up   = 0.896   (mejores tiempos)
+Eficiencia = 0.909   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 22.97 | une 9.20
+PERFIL paralelo[ms]: reparto 0.00 | cuenta 22.92 | histograma 0.56 | empaca 1.41 | alltoall 0.15 | une(local) 8.06 | junta(rank0) 0.73
+RESULTADO,12,1,1553709,13873,0.033728,0.037107,0.9089,1
+### k=12 q=2 corrida=1
+Procesos: 2 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.035714 s   (mejor: 0.034881 s)
+Tiempo paralelo (mediana): 0.021297 s   (mejor: 0.019604 s)
+Speed-up   = 1.677   (mediana serial / mediana paralelo)
+Speed-up   = 1.779   (mejores tiempos)
+Eficiencia = 0.838   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 27.30 | une 10.01
+PERFIL paralelo[ms]: reparto 0.05 | cuenta 26.72 | histograma 0.55 | empaca 1.09 | alltoall 0.16 | une(local) 5.19 | junta(rank0) 0.79
+RESULTADO,12,2,1553709,13873,0.035714,0.021297,1.6770,1
+### k=12 q=2 corrida=2
+Procesos: 2 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.034740 s   (mejor: 0.033210 s)
+Tiempo paralelo (mediana): 0.020200 s   (mejor: 0.019323 s)
+Speed-up   = 1.720   (mediana serial / mediana paralelo)
+Speed-up   = 1.719   (mejores tiempos)
+Eficiencia = 0.860   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 23.04 | une 8.75
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 13.64 | histograma 0.22 | empaca 0.74 | alltoall 0.15 | une(local) 4.25 | junta(rank0) 0.67
+RESULTADO,12,2,1553709,13873,0.034740,0.020200,1.7197,1
+### k=12 q=2 corrida=3
+Procesos: 2 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.035807 s   (mejor: 0.033121 s)
+Tiempo paralelo (mediana): 0.020661 s   (mejor: 0.018754 s)
+Speed-up   = 1.733   (mediana serial / mediana paralelo)
+Speed-up   = 1.766   (mejores tiempos)
+Eficiencia = 0.867   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 23.84 | une 9.15
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 11.53 | histograma 0.84 | empaca 0.84 | alltoall 0.25 | une(local) 4.27 | junta(rank0) 0.67
+RESULTADO,12,2,1553709,13873,0.035807,0.020661,1.7330,1
+### k=12 q=4 corrida=1
+Procesos: 4 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.038022 s   (mejor: 0.032713 s)
+Tiempo paralelo (mediana): 0.018551 s   (mejor: 0.012895 s)
+Speed-up   = 2.050   (mediana serial / mediana paralelo)
+Speed-up   = 2.537   (mejores tiempos)
+Eficiencia = 0.512   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 23.00 | une 9.28
+PERFIL paralelo[ms]: reparto 0.05 | cuenta 11.86 | histograma 0.11 | empaca 0.59 | alltoall 0.24 | une(local) 3.16 | junta(rank0) 0.89
+RESULTADO,12,4,1553709,13873,0.038022,0.018551,2.0496,1
+### k=12 q=4 corrida=2
+Procesos: 4 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.036978 s   (mejor: 0.032836 s)
+Tiempo paralelo (mediana): 0.016134 s   (mejor: 0.013463 s)
+Speed-up   = 2.292   (mediana serial / mediana paralelo)
+Speed-up   = 2.439   (mejores tiempos)
+Eficiencia = 0.573   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 25.82 | une 9.65
+PERFIL paralelo[ms]: reparto 0.05 | cuenta 6.63 | histograma 3.76 | empaca 0.40 | alltoall 0.28 | une(local) 2.24 | junta(rank0) 0.90
+RESULTADO,12,4,1553709,13873,0.036978,0.016134,2.2919,1
+### k=12 q=4 corrida=3
+Procesos: 4 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.035867 s   (mejor: 0.032263 s)
+Tiempo paralelo (mediana): 0.017210 s   (mejor: 0.013325 s)
+Speed-up   = 2.084   (mediana serial / mediana paralelo)
+Speed-up   = 2.421   (mejores tiempos)
+Eficiencia = 0.521   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 24.55 | une 10.82
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 13.23 | histograma 0.16 | empaca 0.64 | alltoall 0.29 | une(local) 3.66 | junta(rank0) 1.23
+RESULTADO,12,4,1553709,13873,0.035867,0.017210,2.0841,1
+### k=12 q=8 corrida=1
+Procesos: 8 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.035439 s   (mejor: 0.033349 s)
+Tiempo paralelo (mediana): 0.014274 s   (mejor: 0.011265 s)
+Speed-up   = 2.483   (mediana serial / mediana paralelo)
+Speed-up   = 2.960   (mejores tiempos)
+Eficiencia = 0.310   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 23.67 | une 8.33
+PERFIL paralelo[ms]: reparto 0.10 | cuenta 6.94 | histograma 0.80 | empaca 0.36 | alltoall 1.58 | une(local) 1.64 | junta(rank0) 1.45
+RESULTADO,12,8,1553709,13873,0.035439,0.014274,2.4827,1
+### k=12 q=8 corrida=2
+Procesos: 8 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.037957 s   (mejor: 0.035498 s)
+Tiempo paralelo (mediana): 0.017104 s   (mejor: 0.011792 s)
+Speed-up   = 2.219   (mediana serial / mediana paralelo)
+Speed-up   = 3.010   (mejores tiempos)
+Eficiencia = 0.277   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 25.75 | une 10.54
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 7.30 | histograma 0.57 | empaca 0.42 | alltoall 0.43 | une(local) 1.64 | junta(rank0) 1.49
+RESULTADO,12,8,1553709,13873,0.037957,0.017104,2.2192,1
+### k=12 q=8 corrida=3
+Procesos: 8 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.037367 s   (mejor: 0.033441 s)
+Tiempo paralelo (mediana): 0.015624 s   (mejor: 0.010781 s)
+Speed-up   = 2.392   (mediana serial / mediana paralelo)
+Speed-up   = 3.102   (mejores tiempos)
+Eficiencia = 0.299   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 22.77 | une 9.10
+PERFIL paralelo[ms]: reparto 0.07 | cuenta 8.19 | histograma 2.04 | empaca 0.43 | alltoall 0.46 | une(local) 1.92 | junta(rank0) 1.75
+RESULTADO,12,8,1553709,13873,0.037367,0.015624,2.3916,1
+### k=12 q=16 corrida=1
+Procesos: 16 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.052933 s   (mejor: 0.034713 s)
+Tiempo paralelo (mediana): 0.530276 s   (mejor: 0.357169 s)
+Speed-up   = 0.100   (mediana serial / mediana paralelo)
+Speed-up   = 0.097   (mejores tiempos)
+Eficiencia = 0.006   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 36.84 | une 13.72
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 5.25 | histograma 61.00 | empaca 0.49 | alltoall 451.30 | une(local) 1.20 | junta(rank0) 71.01
+RESULTADO,12,16,1553709,13873,0.052933,0.530276,0.0998,1
+### k=12 q=16 corrida=2
+Procesos: 16 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.053488 s   (mejor: 0.045561 s)
+Tiempo paralelo (mediana): 0.512018 s   (mejor: 0.478102 s)
+Speed-up   = 0.104   (mediana serial / mediana paralelo)
+Speed-up   = 0.095   (mejores tiempos)
+Eficiencia = 0.007   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 50.21 | une 17.41
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 5.65 | histograma 26.14 | empaca 0.50 | alltoall 508.21 | une(local) 1.17 | junta(rank0) 55.87
+RESULTADO,12,16,1553709,13873,0.053488,0.512018,0.1045,1
+### k=12 q=16 corrida=3
+Procesos: 16 | Libros (k): 12 | Bytes totales: 1553709 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+  [6] shakespeare_julius_caesar           117842 bytes  THE TRAGEDY OF
+  [7] shakespeare_midsummer_nights_dream     97792 bytes  A MIDSUMMER NIGHTΓÇÖS DREAM
+  [8] shakespeare_much_ado_about_nothing    123987 bytes  MUCH ADO ABOUT NOTHING
+  [9] shakespeare_as_you_like_it          128257 bytes  AS YOU LIKE IT
+  [10] shakespeare_twelfth_night           117079 bytes  TWELFTH NIGHT: OR, WHAT YOU WILL
+  [11] shakespeare_the_tempest             100512 bytes  THE TEMPEST
+
+Vocabulario (columnas): 13873 | Matriz: 12 x 13873 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.053851 s   (mejor: 0.051315 s)
+Tiempo paralelo (mediana): 0.528949 s   (mejor: 0.504040 s)
+Speed-up   = 0.102   (mediana serial / mediana paralelo)
+Speed-up   = 0.102   (mejores tiempos)
+Eficiencia = 0.006   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 37.33 | une 14.64
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 35.65 | histograma 3.14 | empaca 0.47 | alltoall 469.01 | une(local) 1.19 | junta(rank0) 37.12
+RESULTADO,12,16,1553709,13873,0.053851,0.528949,0.1018,1
+### k=6 q=1 corrida=1
+Procesos: 1 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.023304 s   (mejor: 0.021399 s)
+Tiempo paralelo (mediana): 0.023940 s   (mejor: 0.022898 s)
+Speed-up   = 0.973   (mediana serial / mediana paralelo)
+Speed-up   = 0.935   (mejores tiempos)
+Eficiencia = 0.973   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 14.17 | une 6.48
+PERFIL paralelo[ms]: reparto 0.00 | cuenta 14.28 | histograma 0.22 | empaca 0.76 | alltoall 0.06 | une(local) 6.10 | junta(rank0) 0.57
+RESULTADO,6,1,868240,10550,0.023304,0.023940,0.9734,1
+### k=6 q=1 corrida=2
+Procesos: 1 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.021437 s   (mejor: 0.020144 s)
+Tiempo paralelo (mediana): 0.022589 s   (mejor: 0.021812 s)
+Speed-up   = 0.949   (mediana serial / mediana paralelo)
+Speed-up   = 0.924   (mejores tiempos)
+Eficiencia = 0.949   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 13.43 | une 6.23
+PERFIL paralelo[ms]: reparto 0.00 | cuenta 13.36 | histograma 0.31 | empaca 0.75 | alltoall 0.05 | une(local) 5.69 | junta(rank0) 0.54
+RESULTADO,6,1,868240,10550,0.021437,0.022589,0.9490,1
+### k=6 q=1 corrida=3
+Procesos: 1 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.020474 s   (mejor: 0.019778 s)
+Tiempo paralelo (mediana): 0.021723 s   (mejor: 0.021046 s)
+Speed-up   = 0.942   (mediana serial / mediana paralelo)
+Speed-up   = 0.940   (mejores tiempos)
+Eficiencia = 0.942   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 13.25 | une 5.98
+PERFIL paralelo[ms]: reparto 0.00 | cuenta 13.04 | histograma 0.29 | empaca 0.72 | alltoall 0.05 | une(local) 5.45 | junta(rank0) 0.52
+RESULTADO,6,1,868240,10550,0.020474,0.021723,0.9425,1
+### k=6 q=2 corrida=1
+Procesos: 2 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.021071 s   (mejor: 0.019943 s)
+Tiempo paralelo (mediana): 0.012750 s   (mejor: 0.011382 s)
+Speed-up   = 1.653   (mediana serial / mediana paralelo)
+Speed-up   = 1.752   (mejores tiempos)
+Eficiencia = 0.826   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 13.11 | une 6.17
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 7.57 | histograma 0.13 | empaca 0.44 | alltoall 0.10 | une(local) 2.87 | junta(rank0) 0.55
+RESULTADO,6,2,868240,10550,0.021071,0.012750,1.6527,1
+### k=6 q=2 corrida=2
+Procesos: 2 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.022120 s   (mejor: 0.021260 s)
+Tiempo paralelo (mediana): 0.013381 s   (mejor: 0.012038 s)
+Speed-up   = 1.653   (mediana serial / mediana paralelo)
+Speed-up   = 1.766   (mejores tiempos)
+Eficiencia = 0.827   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 22.01 | une 8.90
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 7.23 | histograma 4.11 | empaca 0.53 | alltoall 0.19 | une(local) 3.01 | junta(rank0) 0.58
+RESULTADO,6,2,868240,10550,0.022120,0.013381,1.6531,1
+### k=6 q=2 corrida=3
+Procesos: 2 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.020730 s   (mejor: 0.019054 s)
+Tiempo paralelo (mediana): 0.012305 s   (mejor: 0.010499 s)
+Speed-up   = 1.685   (mediana serial / mediana paralelo)
+Speed-up   = 1.815   (mejores tiempos)
+Eficiencia = 0.842   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 12.28 | une 5.96
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 6.50 | histograma 0.32 | empaca 0.42 | alltoall 0.14 | une(local) 2.64 | junta(rank0) 0.49
+RESULTADO,6,2,868240,10550,0.020730,0.012305,1.6847,1
+### k=6 q=4 corrida=1
+Procesos: 4 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.024530 s   (mejor: 0.021440 s)
+Tiempo paralelo (mediana): 0.013119 s   (mejor: 0.008538 s)
+Speed-up   = 1.870   (mediana serial / mediana paralelo)
+Speed-up   = 2.511   (mejores tiempos)
+Eficiencia = 0.467   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 14.57 | une 7.10
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 4.67 | histograma 0.53 | empaca 0.30 | alltoall 0.14 | une(local) 1.84 | junta(rank0) 0.54
+RESULTADO,6,4,868240,10550,0.024530,0.013119,1.8698,1
+### k=6 q=4 corrida=2
+Procesos: 4 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.022531 s   (mejor: 0.020457 s)
+Tiempo paralelo (mediana): 0.012080 s   (mejor: 0.007500 s)
+Speed-up   = 1.865   (mediana serial / mediana paralelo)
+Speed-up   = 2.727   (mejores tiempos)
+Eficiencia = 0.466   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 14.59 | une 6.96
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 6.87 | histograma 0.48 | empaca 0.37 | alltoall 0.22 | une(local) 2.42 | junta(rank0) 1.27
+RESULTADO,6,4,868240,10550,0.022531,0.012080,1.8652,1
+### k=6 q=4 corrida=3
+Procesos: 4 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.022390 s   (mejor: 0.019321 s)
+Tiempo paralelo (mediana): 0.011703 s   (mejor: 0.007298 s)
+Speed-up   = 1.913   (mediana serial / mediana paralelo)
+Speed-up   = 2.647   (mejores tiempos)
+Eficiencia = 0.478   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 12.37 | une 6.10
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 6.43 | histograma 0.33 | empaca 0.32 | alltoall 0.15 | une(local) 2.14 | junta(rank0) 0.64
+RESULTADO,6,4,868240,10550,0.022390,0.011703,1.9132,1
+### k=6 q=8 corrida=1
+Procesos: 8 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.026311 s   (mejor: 0.021265 s)
+Tiempo paralelo (mediana): 0.014230 s   (mejor: 0.009503 s)
+Speed-up   = 1.849   (mediana serial / mediana paralelo)
+Speed-up   = 2.238   (mejores tiempos)
+Eficiencia = 0.231   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 16.46 | une 6.16
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 4.89 | histograma 0.07 | empaca 0.37 | alltoall 0.27 | une(local) 1.25 | junta(rank0) 2.58
+RESULTADO,6,8,868240,10550,0.026311,0.014230,1.8490,1
+### k=6 q=8 corrida=2
+Procesos: 8 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.025234 s   (mejor: 0.019087 s)
+Tiempo paralelo (mediana): 0.012449 s   (mejor: 0.008466 s)
+Speed-up   = 2.027   (mediana serial / mediana paralelo)
+Speed-up   = 2.255   (mejores tiempos)
+Eficiencia = 0.253   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 14.45 | une 6.27
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 8.24 | histograma 1.52 | empaca 0.60 | alltoall 0.42 | une(local) 2.01 | junta(rank0) 2.33
+RESULTADO,6,8,868240,10550,0.025234,0.012449,2.0270,1
+### k=6 q=8 corrida=3
+Procesos: 8 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.025366 s   (mejor: 0.020776 s)
+Tiempo paralelo (mediana): 0.013897 s   (mejor: 0.009375 s)
+Speed-up   = 1.825   (mediana serial / mediana paralelo)
+Speed-up   = 2.216   (mejores tiempos)
+Eficiencia = 0.228   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 14.61 | une 5.98
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 3.44 | histograma 1.67 | empaca 0.29 | alltoall 6.72 | une(local) 1.03 | junta(rank0) 1.03
+RESULTADO,6,8,868240,10550,0.025366,0.013897,1.8253,1
+### k=6 q=16 corrida=1
+Procesos: 16 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.031332 s   (mejor: 0.020938 s)
+Tiempo paralelo (mediana): 0.474457 s   (mejor: 0.291597 s)
+Speed-up   = 0.066   (mediana serial / mediana paralelo)
+Speed-up   = 0.072   (mejores tiempos)
+Eficiencia = 0.004   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 22.28 | une 9.25
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 2.55 | histograma 41.25 | empaca 0.38 | alltoall 422.92 | une(local) 0.75 | junta(rank0) 56.30
+RESULTADO,6,16,868240,10550,0.031332,0.474457,0.0660,1
+### k=6 q=16 corrida=2
+Procesos: 16 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.032758 s   (mejor: 0.029821 s)
+Tiempo paralelo (mediana): 0.517443 s   (mejor: 0.441378 s)
+Speed-up   = 0.063   (mediana serial / mediana paralelo)
+Speed-up   = 0.068   (mejores tiempos)
+Eficiencia = 0.004   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 26.25 | une 9.23
+PERFIL paralelo[ms]: reparto 0.15 | cuenta 3.37 | histograma 51.03 | empaca 0.33 | alltoall 478.76 | une(local) 0.73 | junta(rank0) 21.59
+RESULTADO,6,16,868240,10550,0.032758,0.517443,0.0633,1
+### k=6 q=16 corrida=3
+Procesos: 16 | Libros (k): 6 | Bytes totales: 868240 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+  [3] shakespeare_macbeth                 106466 bytes  MACBETH
+  [4] shakespeare_king_lear               157642 bytes  THE TRAGEDY OF KING LEAR
+  [5] shakespeare_othello                 156322 bytes  OTHELLO, THE MOOR OF VENICE
+
+Vocabulario (columnas): 10550 | Matriz: 6 x 10550 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.032088 s   (mejor: 0.030409 s)
+Tiempo paralelo (mediana): 0.507907 s   (mejor: 0.477055 s)
+Speed-up   = 0.063   (mediana serial / mediana paralelo)
+Speed-up   = 0.064   (mejores tiempos)
+Eficiencia = 0.004   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 26.17 | une 9.56
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 2.40 | histograma 46.70 | empaca 0.34 | alltoall 464.08 | une(local) 0.73 | junta(rank0) 45.56
+RESULTADO,6,16,868240,10550,0.032088,0.507907,0.0632,1
+### k=3 q=1 corrida=1
+Procesos: 1 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.013587 s   (mejor: 0.012553 s)
+Tiempo paralelo (mediana): 0.014360 s   (mejor: 0.013213 s)
+Speed-up   = 0.946   (mediana serial / mediana paralelo)
+Speed-up   = 0.950   (mejores tiempos)
+Eficiencia = 0.946   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 7.97 | une 4.12
+PERFIL paralelo[ms]: reparto 0.00 | cuenta 7.79 | histograma 0.19 | empaca 0.40 | alltoall 0.08 | une(local) 3.76 | junta(rank0) 0.40
+RESULTADO,3,1,447810,7440,0.013587,0.014360,0.9462,1
+### k=3 q=1 corrida=2
+Procesos: 1 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.012270 s   (mejor: 0.011433 s)
+Tiempo paralelo (mediana): 0.012759 s   (mejor: 0.012074 s)
+Speed-up   = 0.962   (mediana serial / mediana paralelo)
+Speed-up   = 0.947   (mejores tiempos)
+Eficiencia = 0.962   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 7.29 | une 3.72
+PERFIL paralelo[ms]: reparto 0.00 | cuenta 7.40 | histograma 0.18 | empaca 0.41 | alltoall 0.07 | une(local) 3.42 | junta(rank0) 0.39
+RESULTADO,3,1,447810,7440,0.012270,0.012759,0.9617,1
+### k=3 q=1 corrida=3
+Procesos: 1 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.012002 s   (mejor: 0.010956 s)
+Tiempo paralelo (mediana): 0.012457 s   (mejor: 0.011386 s)
+Speed-up   = 0.963   (mediana serial / mediana paralelo)
+Speed-up   = 0.962   (mejores tiempos)
+Eficiencia = 0.963   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 6.97 | une 3.55
+PERFIL paralelo[ms]: reparto 0.00 | cuenta 6.69 | histograma 0.08 | empaca 0.37 | alltoall 0.07 | une(local) 3.28 | junta(rank0) 0.37
+RESULTADO,3,1,447810,7440,0.012002,0.012457,0.9634,1
+### k=3 q=2 corrida=1
+Procesos: 2 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.012261 s   (mejor: 0.011021 s)
+Tiempo paralelo (mediana): 0.008264 s   (mejor: 0.007168 s)
+Speed-up   = 1.484   (mediana serial / mediana paralelo)
+Speed-up   = 1.538   (mejores tiempos)
+Eficiencia = 0.742   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 7.80 | une 4.08
+PERFIL paralelo[ms]: reparto 0.02 | cuenta 5.55 | histograma 0.38 | empaca 0.27 | alltoall 0.07 | une(local) 1.97 | junta(rank0) 0.36
+RESULTADO,3,2,447810,7440,0.012261,0.008264,1.4837,1
+### k=3 q=2 corrida=2
+Procesos: 2 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.012373 s   (mejor: 0.011418 s)
+Tiempo paralelo (mediana): 0.007974 s   (mejor: 0.007659 s)
+Speed-up   = 1.552   (mediana serial / mediana paralelo)
+Speed-up   = 1.491   (mejores tiempos)
+Eficiencia = 0.776   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 7.24 | une 4.69
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 4.30 | histograma 0.47 | empaca 0.26 | alltoall 0.06 | une(local) 1.92 | junta(rank0) 0.35
+RESULTADO,3,2,447810,7440,0.012373,0.007974,1.5517,1
+### k=3 q=2 corrida=3
+Procesos: 2 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.011960 s   (mejor: 0.011380 s)
+Tiempo paralelo (mediana): 0.007982 s   (mejor: 0.007577 s)
+Speed-up   = 1.498   (mediana serial / mediana paralelo)
+Speed-up   = 1.502   (mejores tiempos)
+Eficiencia = 0.749   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 7.35 | une 4.10
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 4.72 | histograma 0.70 | empaca 0.22 | alltoall 0.09 | une(local) 1.99 | junta(rank0) 0.38
+RESULTADO,3,2,447810,7440,0.011960,0.007982,1.4985,1
+### k=3 q=4 corrida=1
+Procesos: 4 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.014679 s   (mejor: 0.012143 s)
+Tiempo paralelo (mediana): 0.008826 s   (mejor: 0.006267 s)
+Speed-up   = 1.663   (mediana serial / mediana paralelo)
+Speed-up   = 1.938   (mejores tiempos)
+Eficiencia = 0.416   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 11.00 | une 4.56
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 2.80 | histograma 1.29 | empaca 0.17 | alltoall 0.14 | une(local) 1.02 | junta(rank0) 0.64
+RESULTADO,3,4,447810,7440,0.014679,0.008826,1.6631,1
+### k=3 q=4 corrida=2
+Procesos: 4 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.014759 s   (mejor: 0.012747 s)
+Tiempo paralelo (mediana): 0.006799 s   (mejor: 0.005780 s)
+Speed-up   = 2.171   (mediana serial / mediana paralelo)
+Speed-up   = 2.205   (mejores tiempos)
+Eficiencia = 0.543   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 7.93 | une 5.46
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 3.74 | histograma 0.07 | empaca 0.27 | alltoall 0.12 | une(local) 1.29 | junta(rank0) 0.69
+RESULTADO,3,4,447810,7440,0.014759,0.006799,2.1708,1
+### k=3 q=4 corrida=3
+Procesos: 4 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.013718 s   (mejor: 0.012487 s)
+Tiempo paralelo (mediana): 0.008622 s   (mejor: 0.005978 s)
+Speed-up   = 1.591   (mediana serial / mediana paralelo)
+Speed-up   = 2.089   (mejores tiempos)
+Eficiencia = 0.398   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 8.02 | une 4.04
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 4.22 | histograma 1.20 | empaca 0.34 | alltoall 0.24 | une(local) 2.11 | junta(rank0) 1.61
+RESULTADO,3,4,447810,7440,0.013718,0.008622,1.5910,1
+### k=3 q=8 corrida=1
+Procesos: 8 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.016261 s   (mejor: 0.010719 s)
+Tiempo paralelo (mediana): 0.009873 s   (mejor: 0.004595 s)
+Speed-up   = 1.647   (mediana serial / mediana paralelo)
+Speed-up   = 2.333   (mejores tiempos)
+Eficiencia = 0.206   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 7.05 | une 3.56
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 2.09 | histograma 0.83 | empaca 0.15 | alltoall 0.12 | une(local) 0.58 | junta(rank0) 0.64
+RESULTADO,3,8,447810,7440,0.016261,0.009873,1.6470,1
+### k=3 q=8 corrida=2
+Procesos: 8 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.024145 s   (mejor: 0.011595 s)
+Tiempo paralelo (mediana): 0.014129 s   (mejor: 0.005054 s)
+Speed-up   = 1.709   (mediana serial / mediana paralelo)
+Speed-up   = 2.294   (mejores tiempos)
+Eficiencia = 0.214   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 8.42 | une 5.15
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 3.97 | histograma 0.35 | empaca 0.29 | alltoall 0.22 | une(local) 1.13 | junta(rank0) 1.28
+RESULTADO,3,8,447810,7440,0.024145,0.014129,1.7089,1
+### k=3 q=8 corrida=3
+Procesos: 8 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.018102 s   (mejor: 0.010783 s)
+Tiempo paralelo (mediana): 0.009682 s   (mejor: 0.006578 s)
+Speed-up   = 1.870   (mediana serial / mediana paralelo)
+Speed-up   = 1.639   (mejores tiempos)
+Eficiencia = 0.234   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 13.43 | une 6.30
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 3.24 | histograma 0.42 | empaca 0.26 | alltoall 0.27 | une(local) 1.00 | junta(rank0) 1.12
+RESULTADO,3,8,447810,7440,0.018102,0.009682,1.8696,1
+### k=3 q=16 corrida=1
+Procesos: 16 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.016928 s   (mejor: 0.010862 s)
+Tiempo paralelo (mediana): 0.377527 s   (mejor: 0.276136 s)
+Speed-up   = 0.045   (mediana serial / mediana paralelo)
+Speed-up   = 0.039   (mejores tiempos)
+Eficiencia = 0.003   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 10.72 | une 5.60
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 2.51 | histograma 11.02 | empaca 0.34 | alltoall 423.50 | une(local) 0.45 | junta(rank0) 58.87
+RESULTADO,3,16,447810,7440,0.016928,0.377527,0.0448,1
+### k=3 q=16 corrida=2
+Procesos: 16 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.017103 s   (mejor: 0.015927 s)
+Tiempo paralelo (mediana): 0.432246 s   (mejor: 0.400994 s)
+Speed-up   = 0.040   (mediana serial / mediana paralelo)
+Speed-up   = 0.040   (mejores tiempos)
+Eficiencia = 0.002   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 10.67 | une 5.63
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 2.58 | histograma 40.67 | empaca 0.33 | alltoall 375.19 | une(local) 0.46 | junta(rank0) 17.56
+RESULTADO,3,16,447810,7440,0.017103,0.432246,0.0396,1
+### k=3 q=16 corrida=3
+Procesos: 16 | Libros (k): 3 | Bytes totales: 447810 | Descarga: 0.00 s
+  [0] shakespeare_the_merchant_of_venice    122743 bytes  THE MERCHANT OF VENICE
+  [1] shakespeare_romeo_juliet            144501 bytes  THE TRAGEDY OF ROMEO AND JULIET
+  [2] shakespeare_hamlet                  180566 bytes  THE TRAGEDY OF HAMLET, PRINCE OF DENMARK
+
+Vocabulario (columnas): 7440 | Matriz: 3 x 7440 | CSV: .\salida_tmp.csv
+Serial y paralela dan la misma matriz: SI
+Repeticiones medidas: 11 (mas 1 de calentamiento)
+Tiempo serial   (mediana): 0.017839 s   (mejor: 0.014500 s)
+Tiempo paralelo (mediana): 0.410556 s   (mejor: 0.351250 s)
+Speed-up   = 0.043   (mediana serial / mediana paralelo)
+Speed-up   = 0.041   (mejores tiempos)
+Eficiencia = 0.003   (speed-up / procesos)
+PERFIL serial  [ms]: cuenta 11.40 | une 5.81
+PERFIL paralelo[ms]: reparto 0.01 | cuenta 2.52 | histograma 42.05 | empaca 0.33 | alltoall 343.61 | une(local) 0.44 | junta(rank0) 26.09
+RESULTADO,3,16,447810,7440,0.017839,0.410556,0.0435,1
